@@ -1,0 +1,9 @@
+## Verdeling van componenten
+
+Ik heb met mijn team besproken wat precies componenten zijn op de website. Dit was niet heel lastig omdat we de website grotendeels al hadden ingedeeld in componenten. Nu hebben we na wat zoeken wel een aantal onderdelen gevonden die we eigenlijk kunnen opspliten in kleinere componenten. We hebben er ieder één uitgekozen voor deze deeltaak.
+
+Hier is de verdeling te zien:
+
+## Morphological chart
+
+Eenmaal een component gekozen hebben we de opdracht gekregen om een morphological chart te maken voor het maken van het component.
