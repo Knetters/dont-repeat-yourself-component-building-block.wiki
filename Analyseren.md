@@ -7,3 +7,5 @@ Hier is de verdeling te zien:
 ## Morphological chart
 
 Eenmaal een component gekozen hebben we de opdracht gekregen om een morphological chart te maken voor het maken van het component.
+
+<img width="1280" alt="Screenshot 2023-11-15 at 12 32 32" src="https://github.com/Knetters/dont-repeat-yourself-component-building-block/assets/60781257/31eb73e7-63cd-4447-9d1c-6c4c9fa3682b">
