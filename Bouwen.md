@@ -119,3 +119,19 @@ Verder worden er ook filteritems beheerd. Alle filteritems verliezen hun 'active
 Daarna controleert het of er geen resultaten zijn gevonden. Als dat zo is, toont het een bericht ('Er zijn (nog) geen projecten met die naam.') onder de lijst. Als er wel resultaten zijn, verbergt het dit bericht als het eerder was weergegeven.
 
 Kort samengevat: deze code zorgt ervoor dat, terwijl je iets in het zoekveld typt, de lijst wordt gefilterd op basis van de invoer en toont het een bericht als er geen overeenkomsten worden gevonden.
+
+### filterMe
+
+Elke list met het id filterMe kan door de filter optie gefilterd worden. Zo ziet de lijst er uit:
+```javascript
+<ul id="filterMe">
+<li id="Klimaatadaptatie">Rood</li>
+<li id="Klimaatadaptatie">Blauw</li>
+<li id="Waterkwaliteit">Groen</li>
+<li id="Klimaatadaptatie">Geel</li>
+<li id="B-RAIN">Grijs</li>
+<li id="Klimaatadaptatie">Bruin</li>
+           <li id="Waterkwaliteit">Paars</li>
+            <li id="B-RAIN">Zwart</li>
+</ul>
+```
