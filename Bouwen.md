@@ -125,13 +125,13 @@ Kort samengevat: deze code zorgt ervoor dat, terwijl je iets in het zoekveld typ
 Elke list met het id filterMe kan door de filter optie gefilterd worden. Zo ziet de lijst er uit:
 ```javascript
 <ul id="filterMe">
-<li id="Klimaatadaptatie">Rood</li>
-<li id="Klimaatadaptatie">Blauw</li>
-<li id="Waterkwaliteit">Groen</li>
-<li id="Klimaatadaptatie">Geel</li>
-<li id="B-RAIN">Grijs</li>
-<li id="Klimaatadaptatie">Bruin</li>
-           <li id="Waterkwaliteit">Paars</li>
-            <li id="B-RAIN">Zwart</li>
+    <li id="Klimaatadaptatie">Rood</li>
+    <li id="Klimaatadaptatie">Blauw</li>
+    <li id="Waterkwaliteit">Groen</li>
+    <li id="Klimaatadaptatie">Geel</li>
+    <li id="B-RAIN">Grijs</li>
+    <li id="Klimaatadaptatie">Bruin</li>
+    <li id="Waterkwaliteit">Paars</li>
+    <li id="B-RAIN">Zwart</li>
 </ul>
 ```
